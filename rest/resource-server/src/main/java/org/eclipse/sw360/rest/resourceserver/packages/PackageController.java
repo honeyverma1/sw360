@@ -39,7 +39,6 @@ import org.eclipse.sw360.datahandler.resourcelists.PaginationResult;
 import org.eclipse.sw360.datahandler.resourcelists.ResourceClassNotFoundException;
 import org.eclipse.sw360.datahandler.thrift.PaginationData;
 import org.eclipse.sw360.datahandler.thrift.RequestStatus;
-import org.eclipse.sw360.datahandler.thrift.PaginationData;
 import org.eclipse.sw360.datahandler.thrift.SW360Exception;
 import org.eclipse.sw360.datahandler.thrift.components.Release;
 import org.eclipse.sw360.datahandler.thrift.packages.Package;
@@ -91,7 +90,7 @@ public class PackageController implements RepresentationModelProcessor<Repositor
     private final Sw360ProjectService projectService;
 
     @NonNull
-    private Sw360ReleaseService releaseService;
+    private final Sw360ReleaseService releaseService;
 
     @NonNull
     private final Sw360UserService userService;
